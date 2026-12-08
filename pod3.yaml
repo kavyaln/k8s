@@ -12,4 +12,3 @@ spec:
      image: nginx
      ports:
       - containerPort: 81
-     
